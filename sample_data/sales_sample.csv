@@ -1,0 +1,6 @@
+order_id,order_date,customer_name,email,phone,product,category,city,region,quantity,unit_price,discount_pct
+ord001,2025-03-04,asha patel,asha@example.com,+919000000001,USB Cable,Accessories,Pune,West,2,199,10
+ORD-002,15-04-2025,Ravi Shah,ravi@example.com,9000000002,USB Cable,,Pune,w,1,,5
+ORD-003,31-02-2025,Meera Iyer,meera@example,98765abc,Smartwatch,Electronics,Surat,West,-1,2999,120
+ORD-004,2025-05-01,Kabir Das,kabir@example.com,9000000004,Smartwatch,Electronics,Surat,West,2.5,2999,0
+ORD-004,2025-05-01,Kabir Das,kabir@example.com,9000000004,Smartwatch,Electronics,Surat,West,2.5,2999,0

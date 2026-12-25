@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+openpyxl
+psycopg2-binary
+pwdlib[argon2]
+PyJWT
+email-validator
+python-dotenv
